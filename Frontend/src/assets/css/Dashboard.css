@@ -1,0 +1,9 @@
+/* src/assets/css/Dashboard.css */
+.sidebar-item {
+  transition: all 0.3s ease;
+}
+
+.sidebar-item:hover {
+  background-color: rgba(25, 118, 210, 0.1);
+  transform: translateX(5px);
+}
